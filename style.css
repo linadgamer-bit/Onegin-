@@ -1,0 +1,258 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #160e10;
+    color: #f4e7d5;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #1d1114;
+    border-bottom: 1px solid #76513b;
+}
+
+.logo {
+    color: #d6ad75;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: #ead9c3;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 19px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d9a85d;
+}
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 80px 12%;
+    background:
+    linear-gradient(90deg, #160e10 15%, #160e10dd 55%, #160e1070),
+    url("https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=1600");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+    animation: appear 1.5s ease;
+}
+
+.subtitle, .small-title {
+    color: #c89b64;
+    letter-spacing: 4px;
+    font-size: 17px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 7vw, 82px);
+    margin: 25px 0;
+    line-height: 1.15;
+}
+
+.line {
+    width: 100px;
+    height: 2px;
+    background: #c89b64;
+    margin: 25px 0;
+}
+
+.description {
+    font-size: 25px;
+    color: #d8c7b4;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    border: 1px solid #c89b64;
+    color: #e7c18f;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #c89b64;
+    color: #160e10;
+}
+
+.about, .meaning {
+    padding: 100px 15%;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    margin: 20px 0 35px;
+    color: #e3bc88;
+}
+
+.about p:not(.small-title) {
+    max-width: 800px;
+    margin: 15px auto;
+    font-size: 23px;
+    line-height: 1.7;
+    color: #d9c9b8;
+}
+
+.letter-section {
+    padding: 90px 15%;
+    text-align: center;
+    background: #211416;
+}
+
+.paper {
+    position: relative;
+    max-width: 750px;
+    margin: 40px auto 20px;
+    padding: 55px;
+    background: #e8d4ac;
+    color: #4a3022;
+    box-shadow: 0 15px 50px #0008;
+    text-align: left;
+    transform: rotate(-1deg);
+}
+
+.paper-top {
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.paper p {
+    font-size: 23px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.signature {
+    text-align: right;
+    font-size: 27px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+.seal {
+    position: absolute;
+    bottom: 20px;
+    left: 25px;
+    color: #8c2929;
+    font-size: 30px;
+}
+
+.note {
+    color: #bfae9e;
+    font-size: 16px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.card {
+    padding: 35px 25px;
+    border: 1px solid #72513e;
+    background: #211619;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #d6ad75;
+}
+
+.card span {
+    color: #c89b64;
+    font-size: 30px;
+}
+
+.card h3 {
+    color: #e3bc88;
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+.card p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+footer {
+    padding: 35px;
+    text-align: center;
+    background: #100a0c;
+    color: #bda88e;
+    font-size: 18px;
+    line-height: 2;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 50px 7%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .about, .meaning, .letter-section {
+        padding: 65px 7%;
+    }
+
+    .paper {
+        padding: 30px 22px;
+    }
+}
